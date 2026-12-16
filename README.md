@@ -107,20 +107,12 @@ The CPU writes product_low into the accumulator after the multiplier signals com
 
 ```text
 28-bit-microprogrammed-processor/
-│
 ├── README.md
-├── circuits/
-│   ├── 28bit_cpu.circ
-│   ├── 28bit_alu.circ
-│   └── Booths_multiplication28bit.circ
-│
-├── documentation/
-│   └── FINAL_CA_REPORT.docx
-│
-├── presentation/
-│   └── COMPLETE_PRESENTATION_CA.pptx
-│
-└── screenshots/
+├── 28bit_cpu.circ
+├── 28bit_alu.circ
+├── Booths_multiplication28bit.circ
+├── FINAL_CA_REPORT.docx
+└── COMPLETE_PRESENTATION_CA.pptx
 ```
 
 ## Software Requirements
@@ -131,7 +123,7 @@ The CPU writes product_low into the accumulator after the multiplier signals com
 ## How to Run
 
 1. Clone or download this repository.
-2. Open the main CPU circuit file in Logisim 2.7.1.
+2. Keep all three `.circ` files in the same folder, then open `28bit_cpu.circ` in Logisim 2.7.1.
 3. Load the demonstration machine-code program into RAM.
 4. Reset the processor.
 5. Run the clock manually or using simulation ticks.
